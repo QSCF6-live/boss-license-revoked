@@ -25,5 +25,14 @@
     "code": "BOSS-LIC-eyJ2IjoxLCJzdWIiOiLogZTosIPnlKjmiLciLCJmcCI6IiIsImlhdCI6MTc5NjEwODU1MTE0NiwiZXhwIjoxNzk4NzAwNTUxMTQ2LCJub3RlIjoiIn0.eVIPm984ApzXKkaig_ENI4tTifR1BmKSjWTZLUyU-aeU2hZMIT7TVdsXiYG3H2hx0lszLL4f4qv875Ld4-fbCA",
     "revokedAt": "2026-12-01T07:31:51.020Z",
     "revokedBy": "admin"
+  },
+  {
+    "key": "终测用户@1796110736217",
+    "sub": "终测用户",
+    "iat": 1796110736217,
+    "exp": 1798702736217,
+    "code": "BOSS-LIC-eyJ2IjoxLCJzdWIiOiLnu4jmtYvnlKjmiLciLCJmcCI6IiIsImlhdCI6MTc5NjExMDczNjIxNywiZXhwIjoxNzk4NzAyNzM2MjE3LCJub3RlIjoiIn0._PfVnrn93DCuu5ML4E1XjWJUjRAYWzK4IgYfz-cf7QRprNg-3fxmTORMxDqo6FRCJTg6paIAZktviEIGY-mNBQ",
+    "revokedAt": "2026-12-01T07:38:57.817Z",
+    "revokedBy": "admin"
   }
 ]
