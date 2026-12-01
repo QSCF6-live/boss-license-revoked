@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "key": "线上自测@1796098787491",
+    "sub": "线上自测",
+    "iat": 1796098787491,
+    "exp": 1796703587491,
+    "code": "BOSS-LIC-eyJ2IjoxLCJzdWIiOiLnur_kuIroh6rmtYsiLCJmcCI6IiIsImlhdCI6MTc5NjA5ODc4NzQ5MSwiZXhwIjoxNzk2NzAzNTg3NDkxLCJub3RlIjoi57q_5LiK6aqM6K-BIn0.-epPI6LZe6c8WNkL3fiYsHYGuTN-q2v9YHxaVdRs6rK9zQ-dzyxPjhqCfj51CrR_SOpS7pNcpOASPS_pNpHwCw",
+    "revokedAt": "2026-12-01T04:20:51.220Z",
+    "revokedBy": "admin"
+  },
+  {
+    "key": "留档验证2@1796108115539",
+    "sub": "留档验证2",
+    "iat": 1796108115539,
+    "exp": 1798700115539,
+    "code": "BOSS-LIC-eyJ2IjoxLCJzdWIiOiLnlZnmoaPpqozor4EyIiwiZnAiOiIiLCJpYXQiOjE3OTYxMDgxMTU1MzksImV4cCI6MTc5ODcwMDExNTUzOSwibm90ZSI6IiJ9.jLInojyDbvRo_LqNzVZd2BhT5GJO21dBoilVARmqxJURn23_QG1pxEb1E3xGj1vzAyzKFwBmihjYz_npE5CJBg",
+    "revokedAt": "2026-12-01T06:56:22.819Z",
+    "revokedBy": "admin"
+  },
+  {
+    "key": "联调用户@1796108551146",
+    "sub": "联调用户",
+    "iat": 1796108551146,
+    "exp": 1798700551146,
+    "code": "BOSS-LIC-eyJ2IjoxLCJzdWIiOiLogZTosIPnlKjmiLciLCJmcCI6IiIsImlhdCI6MTc5NjEwODU1MTE0NiwiZXhwIjoxNzk4NzAwNTUxMTQ2LCJub3RlIjoiIn0.eVIPm984ApzXKkaig_ENI4tTifR1BmKSjWTZLUyU-aeU2hZMIT7TVdsXiYG3H2hx0lszLL4f4qv875Ld4-fbCA",
+    "revokedAt": "2026-12-01T07:31:51.020Z",
+    "revokedBy": "admin"
+  }
+]
