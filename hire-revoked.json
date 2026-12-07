@@ -1,0 +1,12 @@
+[
+  {
+    "key": "联通测试@1796612761999",
+    "product": "hire",
+    "sub": "联通测试",
+    "iat": 1796612761999,
+    "exp": 1799204761999,
+    "code": "HIRE-LIC-eyJ2IjoxLCJzdWIiOiLogZTpgJrmtYvor5UiLCJmcCI6IiIsImlhdCI6MTc5NjYxMjc2MTk5OSwiZXhwIjoxNzk5MjA0NzYxOTk5LCJub3RlIjoi5ZCO5Y-w5paw5aKe5oub6IGY5bel5YW35YyF5Yqf6IO96Ieq5rWLIn0.aAH87Nw2SnjvrlDNz_Mr1bDf24wRNkM1O9XGdL4wzi6aI_bLfZ9GZ9olt4N3sN_DIbKoEktcp9je7wEUEbI_Dw",
+    "revokedAt": "2026-12-07T03:06:51.635Z",
+    "revokedBy": "admin"
+  }
+]
