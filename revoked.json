@@ -34,5 +34,14 @@
     "code": "BOSS-LIC-eyJ2IjoxLCJzdWIiOiLnu4jmtYvnlKjmiLciLCJmcCI6IiIsImlhdCI6MTc5NjExMDczNjIxNywiZXhwIjoxNzk4NzAyNzM2MjE3LCJub3RlIjoiIn0._PfVnrn93DCuu5ML4E1XjWJUjRAYWzK4IgYfz-cf7QRprNg-3fxmTORMxDqo6FRCJTg6paIAZktviEIGY-mNBQ",
     "revokedAt": "2026-12-01T07:38:57.817Z",
     "revokedBy": "admin"
+  },
+  {
+    "key": "招聘工具包@1796610959485",
+    "sub": "招聘工具包",
+    "iat": 1796610959485,
+    "exp": 1799202959485,
+    "code": "BOSS-LIC-eyJ2IjoxLCJzdWIiOiLmi5vogZjlt6XlhbfljIUiLCJmcCI6IiIsImlhdCI6MTc5NjYxMDk1OTQ4NSwiZXhwIjoxNzk5MjAyOTU5NDg1LCJub3RlIjoiIn0.jf49IdCUIJZhUJYsOMfDoQO9iRGZI5Bbt3_ZzqmYprXjBuD3YkrwcDoUvTzBw5WVJltWcjj4JADxYwX590FdDA",
+    "revokedAt": "2026-12-07T02:36:15.462Z",
+    "revokedBy": "admin"
   }
 ]
